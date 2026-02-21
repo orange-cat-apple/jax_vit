@@ -1,0 +1,5 @@
+jax/
+vit_weights.msgpack
+__pycache__/
+*.pyc
+.DS_Store
